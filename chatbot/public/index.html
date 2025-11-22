@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A.B Deliveries - צ'אטבוט</title>
+    <link rel="stylesheet" href="chatbot.css">
+</head>
+<body>
+    <div class="chatbot-container" id="chatbotContainer">
+        <div class="chatbot-header">
+            <h3>A.B Deliveries</h3>
+            <button class="close-btn" id="closeBtn">×</button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="message bot-message">
+                <div class="message-content">
+                    שלום! אני כאן כדי לעזור לך עם משלוחים ושירות לקוחות. איך אוכל לעזור לך היום?
+                </div>
+            </div>
+        </div>
+        <div class="chatbot-input-container">
+            <input 
+                type="text" 
+                id="chatbotInput" 
+                class="chatbot-input" 
+                placeholder="הקלד הודעה..."
+                dir="rtl"
+            />
+            <button id="sendBtn" class="send-btn">שלח</button>
+        </div>
+    </div>
+    <button class="chatbot-toggle" id="chatbotToggle">
+        💬
+    </button>
+    <script src="chatbot.js"></script>
+</body>
+</html>
+
